@@ -1,0 +1,75 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Best Car Rental | Vehículos</title>
+    <link href="css/style.css" type="text/css" rel="stylesheet" />
+    <script src="scr/vehiculos.js" defer></script>
+</head>
+<body>
+    <div id="main">
+        <a href="home.html" class="logo"><img src="images/logo.gif" alt="Best Car Rental" onerror="this.replaceWith(this.alt)" /></a>
+        <ul class="topcar">
+            <li><img src="images/img01.jpg" alt="" width="330" height="190" onerror="this.hidden = true" /></li>
+        </ul>
+        <ul class="topnav">
+            <li><a href="home.html">Home</a> | </li>
+            <li><a href="vehiculos.html">Vehículos</a> |</li>
+            <li><a href="#">Reservas</a> |</li>
+            <li><a href="home.html#cotizacion">Calculadora</a> |</li>
+            <li><a href="#">Contáctenos</a></li>
+        </ul>
+
+        <div id="header">
+            <img src="images/header.jpg" alt="" width="778" height="295" onerror="this.hidden = true" />
+        </div>
+        <div id="visor">
+            <div id="imgView">
+                <figure>
+                    <img id="imgVista" width="490" height="300" alt="" />
+                    <figcaption id="sinFoto" hidden>Imagen no disponible</figcaption>
+                </figure>
+            </div>
+
+            <div id="infoCar">
+                <br />
+                <label for="tipoVehiculo">Tipo Vehículo :</label>
+                <select id="tipoVehiculo" name="tipoVehiculo" onchange="mostrarTodo()">
+                    <option id="COM" value="10.45" selected="selected">Compacto</option>
+                    <option id="MED" value="15.50">Mediano</option>
+                    <option id="4WD" value="25.25">Todo Terreno</option>
+                    <option id="FAM" value="20.30">Familiar</option>
+                </select>
+                <br />
+                <br />
+                <p id="infTCar" aria-live="polite">
+                    <strong id="modelo"></strong><br />
+                    <span id="anio"></span>
+                </p>
+            </div>
+
+            <div id="listaImge">
+                <button type="button" class="imagelist" onclick="mostrarImagen(1)">
+                    <img id="img1" width="150" height="110" alt="" />
+                    <span hidden></span>
+                </button>
+                <button type="button" class="imagelist" onclick="mostrarImagen(2)">
+                    <img id="img2" width="150" height="110" alt="" />
+                    <span hidden></span>
+                </button>
+                <button type="button" class="imagelist" onclick="mostrarImagen(3)">
+                    <img id="img3" width="150" height="110" alt="" />
+                    <span hidden></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="foot">
+            Copyright Diseño de Aplicaciones Web (UTN)<br />
+            Plantilla Diseñada por <a href="http://www.free-css-templates.com/">Free CSS Templates</a>
+        </div>
+        <br class="spacer" />
+    </div>
+</body>
+</html>
