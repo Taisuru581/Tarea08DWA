@@ -1,4 +1,3 @@
-// Las claves corresponden a los id de las opciones de Tipo Vehículo.
 const catalogo = {
     COM: [
         { imagen: "Compacto1.png", modelo: "KIA PICANTO", anio: 2016 },
@@ -26,7 +25,6 @@ const tipoVehiculo = document.getElementById("tipoVehiculo");
 const miniaturas = document.querySelectorAll("#listaImge img");
 const vista = document.getElementById("imgVista");
 
-// Si falta una foto, el modelo sigue disponible en la galería.
 function cargarFoto(imagen, vehiculo) {
     const texto = imagen.nextElementSibling;
     imagen.alt = vehiculo.modelo + ", año " + vehiculo.anio;
